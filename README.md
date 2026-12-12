@@ -1,8 +1,6 @@
 ## Hi there 👋
 ![header](https://capsule-render.vercel.app/api?type=waving&color=gradient&height=200&section=header&text=배움에%20즐거움을%20느끼는%20프론트엔드%20개발자%20이태연입니다!&fontSize=28&fontColor=ffffff&animation=fadeIn)
 
-프론트엔드 개발자입니다.
-
 ## 🛠 Tech Stack
 
 **Frontend**
