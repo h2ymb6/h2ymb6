@@ -34,8 +34,3 @@
 **Web**
 
 ![PWA](https://img.shields.io/badge/PWA-5A0FC8?style=flat-square&logo=pwa&logoColor=white)
-
-## 📫 Contact
-
-- 📧 Email: h2ymb5@gmail.com
-- 🔗 Blog / Portfolio: 
