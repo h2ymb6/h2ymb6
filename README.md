@@ -35,10 +35,6 @@
 
 ![PWA](https://img.shields.io/badge/PWA-5A0FC8?style=flat-square&logo=pwa&logoColor=white)
 
-## GitHub Stats
-
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=h2ymb6&layout=compact&theme=default)
-
 ## 📫 Contact
 
 - 📧 Email: h2ymb5@gmail.com
