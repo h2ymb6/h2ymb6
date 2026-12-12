@@ -1,4 +1,3 @@
-## Hi there 👋
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=87CEEB&center=true&vCenter=true&width=600&lines=console.log(%22Hello%2C+I'm+Taeyeon!%22);Frontend+Developer;I+enjoy+learning+new+things!)](https://git.io/typing-svg)
 
 ## 🛠 Tech Stack
